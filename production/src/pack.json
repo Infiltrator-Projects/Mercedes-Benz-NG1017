@@ -1,0 +1,43 @@
+{
+  "pack": "NG1017",
+  "id": "900001017",
+  "repo": "Mercedes-Benz-NG1017",
+  "vehicles": {
+    "ng_1017_fire_engine": {
+      "name": "Mercedes-Benz 1017 (NG) - Fire Engine",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 1017 (NG) - Fire Engine\"",
+        "$COST_USD 1",
+        "$SKILL_FIRETRUCK 28",
+        "$MOVEMENT_SPEED 90",
+        "$MOVEMENT_POWER_KW 124",
+        "$MOVEMENT_EMPTY_WEIGHT 8.5",
+        "$AVAILABLE 1977 1985",
+        "$COUNTRY 39005",
+        "$LODDISTANCE1 200",
+        "$LOD1 lod1.nmf"
+      ],
+      "count": 8,
+      "speed": 90.0,
+      "siren": true,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    }
+  },
+  "tags": [
+    "4"
+  ],
+  "title": "Mercedes-Benz NG 1017",
+  "note": "A forward-control crew cab, shuttered lockers, hose fittings, blue lamps and a roof ladder equip the fire appliance.",
+  "gears": 5,
+  "rpm": 23
+}
