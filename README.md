@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz NG 1017](previewimage.png)
 
+## History
+
+In 1973 Mercedes-Benz began introducing a family of cab-over lorries known as the *Neue Generation*, or NG. The first models went into construction work. The range then expanded across the haulage market, and its forward-control cab became a familiar sight in German fire stations.
+
+The **1017** badge put the truck in the ten-tonne class with roughly 170 PS. Its turbocharged OM 352 A straight-six delivered 124 kW. Fire brigades could specify the 1017 AF, an all-wheel-drive chassis intended for fire service bodies. German civil protection records from 1980 list the 1017 AF with a 3.6-metre wheelbase as the basis for the LF 16-TS.
+
+The compact position of the cab mattered in this work. A fire appliance had to accommodate a full crew, a pump, hose and equipment lockers, yet still be short enough to turn into a narrow street or fit an existing station bay.
+
 ## Installation
 
 1. [Download 900001017.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-NG1017/raw/refs/heads/main/production/900001017.zip).
