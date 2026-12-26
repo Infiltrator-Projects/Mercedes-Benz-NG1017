@@ -14,8 +14,8 @@ The compact position of the cab mattered in this work. A fire appliance had to a
 
 ## Installation
 
-1. [Download 900001017.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-NG1017/raw/refs/heads/main/production/900001017.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900001017.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-NG1017/raw/refs/heads/main/production/900001017.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900001017/workshopconfig.ini`.
 
 ## Vehicles

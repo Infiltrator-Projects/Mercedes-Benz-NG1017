@@ -1,0 +1,31 @@
+{
+  "kind": "truck",
+  "map": {
+    "ng_1017_fire_engine": "ng"
+  },
+  "profiles": {
+    "ng": {
+      "side": [
+        90,
+        76,
+        60,
+        76,
+        62,
+        47,
+        67,
+        41,
+        92,
+        41,
+        96,
+        59,
+        177,
+        59,
+        183,
+        70
+      ],
+      "references": [
+        "https://bigmachinery.nl/products/mercedes-benz-1017-4x4-muster-fahrzeug/"
+      ]
+    }
+  }
+}
